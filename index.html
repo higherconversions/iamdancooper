@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>I Am Dan Cooper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="gameShell" aria-label="I Am Dan Cooper browser game">
+    <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+    <section id="hud" class="hud hidden" aria-live="polite">
+      <div class="hud-card">
+        <span id="cashText">Cash: $0 / $200,000</span>
+        <span id="timerText">00:00</span>
+      </div>
+      <div class="bars">
+        <label>
+          <span>Stamina</span>
+          <meter id="staminaBar" min="0" max="100" value="100"></meter>
+        </label>
+        <label>
+          <span>Suspicion</span>
+          <meter id="suspicionBar" min="0" max="100" value="0"></meter>
+        </label>
+      </div>
+      <div id="objectiveText" class="objective">Find the scattered cash bundles</div>
+      <div id="messageText" class="message"></div>
+    </section>
+
+    <section id="overlay" class="overlay">
+      <div class="panel title-panel">
+        <p class="eyebrow">A rainy forest survival mystery</p>
+        <h1>I Am Dan Cooper</h1>
+        <p class="subtitle">Find the cash. Stay hidden. Get out alive.</p>
+        <div class="instructions">
+          <p><strong>Move:</strong> WASD or arrow keys</p>
+          <p><strong>Sprint:</strong> Shift drains stamina</p>
+          <p><strong>Interact:</strong> Spacebar or E</p>
+          <p>Watch the cash scatter, recover $200,000, avoid searchlights and patrols, then return to the duffle bag.</p>
+        </div>
+        <button id="startButton" class="pixel-button">Start</button>
+      </div>
+    </section>
+
+    <section id="mobileControls" class="mobile-controls" aria-label="Touch controls">
+      <div class="dpad">
+        <button data-dir="up" aria-label="Move up">^</button>
+        <button data-dir="left" aria-label="Move left">&lt;</button>
+        <button data-dir="down" aria-label="Move down">v</button>
+        <button data-dir="right" aria-label="Move right">&gt;</button>
+      </div>
+      <div class="actions">
+        <button id="touchSprint" aria-label="Sprint">RUN</button>
+        <button id="touchInteract" aria-label="Interact">E</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
